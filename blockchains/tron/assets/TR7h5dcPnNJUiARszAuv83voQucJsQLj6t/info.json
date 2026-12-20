@@ -1,0 +1,11 @@
+{
+  "name": "TetlerUSD",
+  "website": "https://dexsnake.com/",
+  "description": "Tetler USD is an independent TRC-20 token on TRON. It is not issued by or affiliated with Tether and does not claim USD backing or redemption at par.",
+  "explorer": "https://tronscan.io/#/token20/TR7h5dcPnNJUiARszAuv83voQucJsQLj6t",
+  "type": "TRC20",
+  "symbol": "UDST",
+  "decimals": 6,
+  "status": "active",
+  "id": "TR7h5dcPnNJUiARszAuv83voQucJsQLj6t"
+}
